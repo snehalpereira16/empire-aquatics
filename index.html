@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Empire Aquatics | The Premium Pets Showroom — Sagara</title>
+  <meta name="description" content="Empire Aquatics — The Premium Pets Showroom in Sagara, Karnataka. Exotic fish, custom aquariums, planted tanks, and aquatic accessories." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#090909',
+            charcoal: '#141414',
+            cardbg: '#161616',
+            gold: {
+              light: '#F5D76E',
+              DEFAULT: '#D4AF37',
+              dark: '#AA7C11'
+            }
+          },
+          fontFamily: {
+            display: ['Cinzel', 'serif'],
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #090909;
+      color: #f3f4f6;
+      font-family: 'Inter', sans-serif;
+    }
+    .gold-text {
+      background: linear-gradient(135deg, #F5D76E 0%, #D4AF37 50%, #AA7C11 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-btn {
+      background: linear-gradient(135deg, #F5D76E 0%, #D4AF37 60%, #AA7C11 100%);
+      color: #090909;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .gold-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.35);
+    }
+    .gold-border {
+      border: 1px solid rgba(212, 175, 55, 0.28);
+    }
+    .gold-border:hover {
+      border-color: rgba(245, 215, 110, 0.65);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-12 h-12 rounded-full border-2 border-gold overflow-hidden bg-black flex items-center justify-center shrink-0">
+          <img src="logo.png" alt="Empire Aquatics Logo" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <svg style="display:none;" class="w-8 h-8 text-gold" viewBox="0 0 64 64" fill="currentColor">
+            <path d="M52 24c-4-4-11-5-17-2-5-7-13-11-21-9 3 4 4 8 3 12-5 1-9 4-11 8 5 1 9 0 13-2 2 5 7 9 13 11 0-5 2-9 6-11 6 3 13 2 18-3 2-2 2-3-4-4zM45 27a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-display text-lg sm:text-xl font-bold tracking-wider gold-text leading-none">EMPIRE AQUATICS</span>
+          <span class="block text-[10px] sm:text-xs tracking-[0.2em] text-gray-400 uppercase mt-1">The Premium Pets Showroom</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="#catalog" class="hover:text-gold transition">Collection</a>
+        <a href="#gallery" class="hover:text-gold transition">Showroom</a>
+        <a href="#faq" class="hover:text-gold transition">Care Guide</a>
+        <a href="#contact" class="hover:text-gold transition">Visit Us</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://chat.whatsapp.com/HguKgrphwl74tyR6jexldx?s=hd&p=i&iam=2" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold border border-gold/40 text-gold hover:bg-gold/10 transition">
+          WhatsApp Group
+        </a>
+        <button id="open-cart-btn" class="relative gold-btn px-4 py-2 rounded-full text-sm flex items-center gap-2">
+          <span>Cart</span>
+          <span id="cart-count" class="bg-obsidian text-gold-light text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden py-20 sm:py-28 px-4 sm:px-6 lg:px-8 border-b border-gold/15">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(212,175,55,0.14),_transparent_60%)] pointer-events-none"></div>
+    <div class="max-w-5xl mx-auto text-center relative z-10">
+      <div class="w-24 h-24 sm:w-28 sm:h-28 mx-auto mb-6 rounded-full border-2 border-gold shadow-[0_0_30px_rgba(212,175,55,0.25)] overflow-hidden bg-black flex items-center justify-center">
+        <img src="logo.png" alt="Empire Aquatics" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <svg style="display:none;" class="w-16 h-16 text-gold" viewBox="0 0 64 64" fill="currentColor">
+          <path d="M52 24c-4-4-11-5-17-2-5-7-13-11-21-9 3 4 4 8 3 12-5 1-9 4-11 8 5 1 9 0 13-2 2 5 7 9 13 11 0-5 2-9 6-11 6 3 13 2 18-3 2-2 2-3-4-4zM45 27a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/>
+        </svg>
+      </div>
+      <p class="text-xs sm:text-sm uppercase tracking-[0.28em] text-gold mb-3">Sagara, Karnataka &bull; Open Daily 9:30 AM – 9:30 PM</p>
+      <h1 class="font-display text-4xl sm:text-6xl font-bold tracking-wide gold-text mb-4">EMPIRE AQUATICS</h1>
+      <p class="text-sm sm:text-base uppercase tracking-[0.25em] text-gray-300 mb-6">&mdash; The Premium Pets Showroom &mdash;</p>
+      <p class="max-w-2xl mx-auto text-gray-400 text-base sm:text-lg mb-10 leading-relaxed">
+        Discover exotic ornamental fish, custom glass aquariums, planted tank essentials, and premium fish food at Sagara's trusted destination for aquatic enthusiasts.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="#catalog" class="gold-btn px-8 py-3.5 rounded-full text-sm uppercase tracking-wider">Explore Collection</a>
+        <a href="https://maps.app.goo.gl/iiNSiqnZT5iQtCJJ9?g_st=ic" target="_blank" rel="noopener" class="px-8 py-3.5 rounded-full text-sm uppercase tracking-wider border border-gold/50 text-gold-light hover:bg-gold/10 transition">Get Directions</a>
+      </div>
+
+      <div class="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+        <div class="bg-cardbg gold-border rounded-xl p-4">
+          <div class="font-display text-lg gold-text font-bold">Exotic Fish</div>
+          <div class="text-xs text-gray-400 mt-1">Healthy & Quarantined</div>
+        </div>
+        <div class="bg-cardbg gold-border rounded-xl p-4">
+          <div class="font-display text-lg gold-text font-bold">Custom Tanks</div>
+          <div class="text-xs text-gray-400 mt-1">All Sizes & Setups</div>
+        </div>
+        <div class="bg-cardbg gold-border rounded-xl p-4">
+          <div class="font-display text-lg gold-text font-bold">9:30 – 9:30</div>
+          <div class="text-xs text-gray-400 mt-1">Open Every Day</div>
+        </div>
+        <div class="bg-cardbg gold-border rounded-xl p-4">
+          <div class="font-display text-lg gold-text font-bold">WhatsApp</div>
+          <div class="text-xs text-gray-400 mt-1">Direct Stock Updates</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section id="catalog" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="font-display text-3xl sm:text-4xl font-bold gold-text mb-3">Our Collection</h2>
+      <p class="text-gray-400 max-w-xl mx-auto">Browse popular exotic fish, aquariums, and accessories. Add items to your cart and send your inquiry directly to us on WhatsApp.</p>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-3 mb-10" id="filter-buttons">
+      <button data-filter="all" class="filter-btn gold-btn px-5 py-2 rounded-full text-sm">All Items</button>
+      <button data-filter="fish" class="filter-btn px-5 py-2 rounded-full text-sm border border-gold/30 text-gray-300 hover:border-gold">Exotic Fish</button>
+      <button data-filter="tanks" class="filter-btn px-5 py-2 rounded-full text-sm border border-gold/30 text-gray-300 hover:border-gold">Aquarium Tanks</button>
+      <button data-filter="accessories" class="filter-btn px-5 py-2 rounded-full text-sm border border-gold/30 text-gray-300 hover:border-gold">Filters & Food</button>
+    </div>
+
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+  <!-- Showroom / Gallery Section -->
+  <section id="gallery" class="py-20 px-4 sm:px-6 lg:px-8 bg-charcoal border-y border-gold/15">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="font-display text-3xl sm:text-4xl font-bold gold-text mb-3">Inside the Showroom</h2>
+        <p class="text-gray-400">Follow <a href="https://www.instagram.com/empireaquatics.sagara?cnvx=bGRvamtwbTBjMXR6" target="_blank" rel="noopener" class="text-gold underline">@empireaquatics.sagara</a> for daily arrivals, exotic drops, and custom tank builds.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-cardbg gold-border rounded-2xl overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80" alt="Exotic Freshwater Fish" class="w-full h-56 object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-lg text-gold-light font-semibold">Exotic Ornamental Fish</h3>
+            <p class="text-sm text-gray-400 mt-1">Bettas, Flowerhorns, Arowanas, Discus, Cichlids, Goldfish, and vibrant community fish.</p>
+          </div>
+        </div>
+        <div class="bg-cardbg gold-border rounded-2xl overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1520302519878-3ea42e9e6d04?auto=format&fit=crop&w=800&q=80" alt="Planted Aquarium" class="w-full h-56 object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-lg text-gold-light font-semibold">Custom Aquascaping</h3>
+            <p class="text-sm text-gray-400 mt-1">Tailored home and office aquariums with LED lighting, driftwood, natural substrate, and filtration.</p>
+          </div>
+        </div>
+        <div class="bg-cardbg gold-border rounded-2xl overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80" alt="Aquarium Care" class="w-full h-56 object-cover" />
+          <div class="p-5">
+            <h3 class="font-display text-lg text-gold-light font-semibold">Complete Pet Care</h3>
+            <p class="text-sm text-gray-400 mt-1">Premium pellets, water conditioners, canister & sponge filters, heaters, and air pumps.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+    <h2 class="font-display text-3xl sm:text-4xl font-bold gold-text text-center mb-10">Care Guide & FAQ</h2>
+    <div class="space-y-4">
+      <details class="bg-cardbg gold-border rounded-xl p-5 group">
+        <summary class="font-semibold text-gold-light cursor-pointer flex justify-between items-center">
+          How do I check live stock and place an order?
+          <span class="text-gold group-open:rotate-45 transition text-xl">+</span>
+        </summary>
+        <p class="text-gray-400 text-sm mt-3 leading-relaxed">Add your preferred fish or accessories to the cart and click "Order via WhatsApp", or join our official WhatsApp group for real-time videos of new arrivals.</p>
+      </details>
+      <details class="bg-cardbg gold-border rounded-xl p-5 group">
+        <summary class="font-semibold text-gold-light cursor-pointer flex justify-between items-center">
+          Where is Empire Aquatics located?
+          <span class="text-gold group-open:rotate-45 transition text-xl">+</span>
+        </summary>
+        <p class="text-gray-400 text-sm mt-3 leading-relaxed">We are located on Ashok Rd, near Axis Bank, Sagara, Karnataka 577401. Open every day from 9:30 AM to 9:30 PM.</p>
+      </details>
+      <details class="bg-cardbg gold-border rounded-xl p-5 group">
+        <summary class="font-semibold text-gold-light cursor-pointer flex justify-between items-center">
+          Do you set up custom fish tanks for homes or offices?
+          <span class="text-gold group-open:rotate-45 transition text-xl">+</span>
+        </summary>
+        <p class="text-gray-400 text-sm mt-3 leading-relaxed">Yes! Call us at 70193 53127 or visit our showroom to discuss custom tank dimensions, stands, lighting, and low-maintenance planted setups.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="bg-charcoal border-t border-gold/25 pt-16 pb-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-gold/15">
+      <div>
+        <h3 class="font-display text-2xl font-bold gold-text">EMPIRE AQUATICS</h3>
+        <p class="text-xs uppercase tracking-[0.2em] text-gray-400 mt-1 mb-4">The Premium Pets Showroom</p>
+        <p class="text-sm text-gray-400 leading-relaxed">Sagara's premier destination for exotic ornamental fish, custom aquariums, and quality aquatic supplies.</p>
+      </div>
+      <div>
+        <h4 class="font-display text-sm uppercase tracking-wider text-gold mb-4">Visit & Hours</h4>
+        <p class="text-sm text-gray-300 leading-relaxed">Ashok Rd, near Axis Bank,<br />Sagara, Karnataka 577401</p>
+        <p class="text-sm text-gray-400 mt-2">Open Daily: 9:30 AM – 9:30 PM</p>
+        <a href="https://maps.app.goo.gl/iiNSiqnZT5iQtCJJ9?g_st=ic" target="_blank" rel="noopener" class="inline-block mt-3 text-sm text-gold hover:underline">Open in Google Maps &rarr;</a>
+      </div>
+      <div>
+        <h4 class="font-display text-sm uppercase tracking-wider text-gold mb-4">Connect With Us</h4>
+        <div class="flex flex-col gap-2.5 text-sm">
+          <a href="tel:+917019353127" class="text-gray-300 hover:text-gold transition">Phone: +91 70193 53127</a>
+          <a href="https://wa.me/917019353127" target="_blank" rel="noopener" class="text-gray-300 hover:text-gold transition">WhatsApp Direct Message</a>
+          <a href="https://chat.whatsapp.com/HguKgrphwl74tyR6jexldx?s=hd&p=i&iam=2" target="_blank" rel="noopener" class="text-gray-300 hover:text-gold transition">Join Our WhatsApp Group</a>
+          <a href="https://www.instagram.com/empireaquatics.sagara?cnvx=bGRvamtwbTBjMXR6" target="_blank" rel="noopener" class="text-gray-300 hover:text-gold transition">Instagram: @empireaquatics.sagara</a>
+        </div>
+      </div>
+    </div>
+    <p class="text-center text-xs text-gray-500 pt-8">&copy; 2026 Empire Aquatics — The Premium Pets Showroom, Sagara. All rights reserved.</p>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div id="cart-backdrop" class="absolute inset-0 bg-black/70 backdrop-blur-sm"></div>
+    <div class="absolute right-0 top-0 h-full w-full max-w-md bg-charcoal border-l border-gold/30 flex flex-col">
+      <div class="p-6 border-b border-gold/20 flex items-center justify-between">
+        <h3 class="font-display text-xl gold-text font-bold">Your Inquiry Cart</h3>
+        <button id="close-cart-btn" class="text-gray-400 hover:text-gold text-2xl leading-none">&times;</button>
+      </div>
+      <div id="cart-items" class="flex-1 overflow-y-auto p-6 space-y-4">
+        <p class="text-gray-400 text-sm text-center py-10">Your cart is empty.</p>
+      </div>
+      <div class="p-6 border-t border-gold/20 space-y-4">
+        <div class="flex justify-between text-base font-semibold">
+          <span class="text-gray-300">Estimated Total</span>
+          <span id="cart-total" class="gold-text font-display">₹0</span>
+        </div>
+        <button id="whatsapp-order-btn" class="w-full gold-btn py-3.5 rounded-full text-sm uppercase tracking-wider">Order via WhatsApp</button>
+        <p class="text-[11px] text-gray-400 text-center">Prices shown are indicative. Live stock & final price confirmed on WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const products = [
+      { id: 1, name: "Super Red Halfmoon Betta", category: "fish", price: 450, tag: "Exotic", img: "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=600&q=80", desc: "Vibrant finnage, hardy freshwater centerpiece fish." },
+      { id: 2, name: "Koi Angelfish (Pair)", category: "fish", price: 650, tag: "Popular", img: "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=600&q=80", desc: "Graceful marbled orange, white, and black angelfish." },
+      { id: 3, name: "Oranda Goldfish", category: "fish", price: 300, tag: "Beginner", img: "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=600&q=80", desc: "Classic ornamental goldfish ideal for home tanks." },
+      { id: 4, name: "2ft Rimless Glass Aquarium", category: "tanks", price: 2800, tag: "Custom", img: "https://images.unsplash.com/photo-1520302519878-3ea42e9e6d04?auto=format&fit=crop&w=600&q=80", desc: "Crystal-clear silicone finish glass tank for planted or fish-only setups." },
+      { id: 5, name: "Nano Desktop Cube Tank", category: "tanks", price: 1450, tag: "Compact", img: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80", desc: "Perfect for bettas, shrimp, or office desks." },
+      { id: 6, name: "High-Protein Exotic Fish Food", category: "accessories", price: 250, tag: "Care", img: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=600&q=80", desc: "Color-enhancing sinking and floating pellets for daily feeding." }
+    ];
+
+    let cart = [];
+
+    const grid = document.getElementById('product-grid');
+    const cartCount = document.getElementById('cart-count');
+    const cartItemsEl = document.getElementById('cart-items');
+    const cartTotalEl = document.getElementById('cart-total');
+    const cartDrawer = document.getElementById('cart-drawer');
+
+    function renderProducts(filter = 'all') {
+      const list = filter === 'all' ? products : products.filter(p => p.category === filter);
+      grid.innerHTML = list.map(p => `
+        <div class="bg-cardbg gold-border rounded-2xl overflow-hidden flex flex-col">
+          <div class="relative h-52 overflow-hidden bg-black">
+            <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-obsidian/85 text-gold-light border border-gold/40 text-[11px] uppercase tracking-wider px-2.5 py-1 rounded-full">${p.tag}</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="font-display text-lg text-white font-semibold">${p.name}</h3>
+            <p class="text-sm text-gray-400 mt-1 flex-1">${p.desc}</p>
+            <div class="flex items-center justify-between mt-5 pt-4 border-t border-gold/15">
+              <span class="font-display text-xl gold-text font-bold">₹${p.price}</span>
+              <button onclick="addToCart(${p.id})" class="gold-btn px-4 py-2 rounded-full text-xs uppercase tracking-wider">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function addToCart(id) {
+      const existing = cart.find(i => i.id === id);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        const prod = products.find(p => p.id === id);
+        cart.push({ ...prod, qty: 1 });
+      }
+      updateCartUI();
+      cartDrawer.classList.remove('hidden');
+    }
+
+    function changeQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+      const totalPrice = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+      cartCount.textContent = totalItems;
+      cartTotalEl.textContent = `₹${totalPrice}`;
+
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = `<p class="text-gray-400 text-sm text-center py-10">Your cart is empty.</p>`;
+        return;
+      }
+
+      cartItemsEl.innerHTML = cart.map(i => `
+        <div class="flex items-center gap-4 bg-obsidian gold-border rounded-xl p-3">
+          <img src="${i.img}" alt="${i.name}" class="w-16 h-16 rounded-lg object-cover shrink-0" />
+          <div class="flex-1 min-w-0">
+            <h4 class="text-sm font-semibold text-white truncate">${i.name}</h4>
+            <p class="text-xs text-gold mt-0.5">₹${i.price} each</p>
+            <div class="flex items-center gap-2 mt-2">
+              <button onclick="changeQty(${i.id}, -1)" class="w-6 h-6 rounded bg-charcoal border border-gold/40 text-gold text-xs">-</button>
+              <span class="text-xs font-semibold">${i.qty}</span>
+              <button onclick="changeQty(${i.id}, 1)" class="w-6 h-6 rounded bg-charcoal border border-gold/40 text-gold text-xs">+</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-5 py-2 rounded-full text-sm border border-gold/30 text-gray-300 hover:border-gold';
+        });
+        btn.className = 'filter-btn gold-btn px-5 py-2 rounded-full text-sm';
+        renderProducts(btn.dataset.filter);
+      });
+    });
+
+    document.getElementById('open-cart-btn').addEventListener('click', () => cartDrawer.classList.remove('hidden'));
+    document.getElementById('close-cart-btn').addEventListener('click', () => cartDrawer.classList.add('hidden'));
+    document.getElementById('cart-backdrop').addEventListener('click', () => cartDrawer.classList.add('hidden'));
+
+    document.getElementById('whatsapp-order-btn').addEventListener('click', () => {
+      if (cart.length === 0) return;
+      const lines = cart.map(i => `- ${i.name} x${i.qty} (₹${i.price * i.qty})`).join('%0A');
+      const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+      const message = `Hello Empire Aquatics! I would like to inquire about:%0A${lines}%0A%0AEstimated Total: ₹${total}`;
+      window.open(`https://wa.me/917019353127?text=${message}`, '_blank');
+    });
+
+    renderProducts();
+  </script>
+</body>
+</html>
