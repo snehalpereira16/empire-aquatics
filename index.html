@@ -62,7 +62,7 @@
 </head>
 <body class="antialiased selection:bg-gold selection:text-obsidian">
 
-  <!-- Top Announcement Bar (inspired by Veda Aquarium) -->
+  <!-- Top Announcement Bar -->
   <div class="bg-gold text-obsidian text-xs font-semibold py-2 px-4 text-center flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
     <span>Open Daily: 9:30 AM – 9:30 PM &bull; Sagara</span>
     <span class="hidden sm:inline">|</span>
@@ -152,7 +152,7 @@
   <section id="catalog" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
     <div class="text-center mb-10">
       <h2 class="font-display text-3xl sm:text-4xl font-bold gold-text mb-3">Shop by Type &amp; New Arrivals</h2>
-      <p class="text-gray-400 max-w-xl mx-auto text-sm sm:text-base">Choose your pack size, add to cart, and send your order inquiry directly to us on WhatsApp.</p>
+      <p class="text-gray-400 max-w-xl mx-auto text-sm sm:text-base">Choose your pack size (price updates automatically), add to cart, and send your order inquiry directly to us on WhatsApp.</p>
     </div>
 
     <!-- Filter Chips + Sort Dropdown -->
@@ -308,147 +308,9 @@
   </div>
 
   <script>
+    // Note: Set each item's "price" to the SINGLE (1 piece) price.
+    // Selecting Pair = 2x, Pack of 4 = 4x, Pack of 6 = 6x automatically.
     const products = [
-      { id: 1, name: "Jumbo Size Bumblebee Guppy", category: "guppies-mollies", price: 180, tag: "New Arrival", packOptions: ["Single", "Pair", "Pack of 4"], img: "bumblebee-guppy.jpg", fallbackImg: "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=600&q=80", desc: "Jumbo size bumblebee guppy — active and healthy showroom stock." },
-      { id: 2, name: "White Tuxedo Guppy (Offer Sale)", category: "guppies-mollies", price: 150, tag: "Offer Sale", packOptions: ["Single", "Pair", "Pack of 4"], img: "white-tuxedo-guppy.jpg", fallbackImg: "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=600&q=80", desc: "Special offer sale on crisp White Tuxedo Guppies." },
-      { id: 3, name: "Koi Swordtail", category: "guppies-mollies", price: 200, tag: "New Arrival", packOptions: ["Single", "Pair"], img: "koi-swordtail.jpg", fallbackImg: "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=600&q=80", desc: "Bright tri-color Koi Swordtail livebearer." },
-      { id: 4, name: "Lion Head Goldfish", category: "goldfish-koi", price: 220, tag: "New Arrival", packOptions: ["Single", "Pair"], img: "lion-head-goldfish.jpg", fallbackImg: "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=600&q=80", desc: "Classic ornamental Lion Head Goldfish." },
-      { id: 5, name: "Red & White Koi", category: "goldfish-koi", price: 250, tag: "New Arrival", packOptions: ["Single", "Pair"], img: "red-white-koi.jpg", fallbackImg: "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=600&q=80", desc: "Vibrant Red and White Koi." },
-      { id: 6, name: "Albino Tinfoil Barb (1.5\")", category: "barbs-sharks", price: 110, tag: "New Arrival", packOptions: ["Single", "Pair", "Pack of 4"], img: "albino-tinfoil.jpg", fallbackImg: "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=600&q=80", desc: "1.5-inch Albino Tinfoil — great schooling tankmate." },
-      { id: 7, name: "Gourami", category: "exotic-cleaners", price: 120, tag: "New Arrival", packOptions: ["Single", "Pair"], img: "gourami.jpg", fallbackImg: "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=600&q=80", desc: "Peaceful, colorful Gourami for community tanks." },
-      { id: 8, name: "Yellow Fiddler Crab", category: "exotic-cleaners", price: 150, tag: "Exotic", packOptions: ["Single", "Pair"], img: "yellow-fiddler-crab.jpg", fallbackImg: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80", desc: "Unique Yellow Fiddler Crab — semi-aquatic showcase favorite." },
-      { id: 9, name: "Black Sucker Catfish (5\")", category: "exotic-cleaners", price: 180, tag: "Tank Cleaner", packOptions: ["Single"], img: "black-sucker-catfish.jpg", fallbackImg: "https://images.unsplash.com/photo-1520302519878-3ea42e9e6d04?auto=format&fit=crop&w=600&q=80", desc: "5-inch Black Sucker Catfish — helps keep glass and decor clean." },
-      { id: 10, name: "Panda Molly", category: "guppies-mollies", price: 80, tag: "New Arrival", packOptions: ["Single", "Pair", "Pack of 4"], img: "panda-molly.jpg", fallbackImg: "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=600&q=80", desc: "Distinctive black-and-white Panda Molly." },
-      { id: 11, name: "Molly", category: "guppies-mollies", price: 50, tag: "Beginner", packOptions: ["Single", "Pair", "Pack of 4"], img: "molly.jpg", fallbackImg: "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=600&q=80", desc: "Hardy, active community Molly." },
-      { id: 12, name: "Mixed Guppy", category: "guppies-mollies", price: 40, tag: "Popular", packOptions: ["Single", "Pair", "Pack of 6"], img: "mixed-guppy.jpg", fallbackImg: "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=600&q=80", desc: "Assorted colorful Mixed Guppies." },
-      { id: 13, name: "Melon Barb", category: "barbs-sharks", price: 90, tag: "New Arrival", packOptions: ["Single", "Pair", "Pack of 4"], img: "melon-barb.jpg", fallbackImg: "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=600&q=80", desc: "Vibrant schooling Melon Barb." },
-      { id: 14, name: "Rohini Barb", category: "barbs-sharks", price: 85, tag: "New Arrival", packOptions: ["Single", "Pair", "Pack of 4"], img: "rohini-barb.jpg", fallbackImg: "https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=600&q=80", desc: "Hardy and active Rohini Barb." },
-      { id: 15, name: "Albino Rainbow Shark", category: "barbs-sharks", price: 160, tag: "Exotic", packOptions: ["Single"], img: "albino-rainbow-shark.jpg", fallbackImg: "https://images.unsplash.com/photo-1520302519878-3ea42e9e6d04?auto=format&fit=crop&w=600&q=80", desc: "Sleek Albino Rainbow Shark with bright fins." },
-      { id: 16, name: "2ft Rimless Glass Aquarium", category: "tanks", price: 2800, tag: "Custom", packOptions: ["Standard Tank"], img: "https://images.unsplash.com/photo-1520302519878-3ea42e9e6d04?auto=format&fit=crop&w=600&q=80", fallbackImg: "https://images.unsplash.com/photo-1520302519878-3ea42e9e6d04?auto=format&fit=crop&w=600&q=80", desc: "Crystal-clear silicone finish glass tank for planted or fish-only setups." },
-      { id: 17, name: "Nano Desktop Cube Tank", category: "tanks", price: 1450, tag: "Compact", packOptions: ["Standard Tank"], img: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80", fallbackImg: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80", desc: "Perfect for bettas, shrimp, or office desks." },
-      { id: 18, name: "High-Protein Exotic Fish Food", category: "accessories", price: 250, tag: "Care", packOptions: ["1 Pack", "2 Packs"], img: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=600&q=80", fallbackImg: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=600&q=80", desc: "Color-enhancing sinking and floating pellets for daily feeding." }
-    ];
-
-    let cart = [];
-    let currentFilter = 'all';
-    let currentSort = 'default';
-
-    const grid = document.getElementById('product-grid');
-    const productCountEl = document.getElementById('product-count');
-    const cartCount = document.getElementById('cart-count');
-    const cartItemsEl = document.getElementById('cart-items');
-    const cartTotalEl = document.getElementById('cart-total');
-    const cartDrawer = document.getElementById('cart-drawer');
-
-    function renderProducts() {
-      let list = currentFilter === 'all' ? [...products] : products.filter(p => p.category === currentFilter);
-      if (currentSort === 'price-asc') list.sort((a, b) => a.price - b.price);
-      if (currentSort === 'price-desc') list.sort((a, b) => b.price - a.price);
-      if (currentSort === 'alpha') list.sort((a, b) => a.name.localeCompare(b.name));
-
-      productCountEl.textContent = `Showing ${list.length} product${list.length === 1 ? '' : 's'}`;
-
-      grid.innerHTML = list.map(p => `
-        <div class="bg-cardbg gold-border rounded-2xl overflow-hidden flex flex-col">
-          <div class="relative h-52 overflow-hidden bg-black">
-            <img src="${p.img}" onerror="this.onerror=null; this.src='${p.fallbackImg}';" alt="${p.name}" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
-            <span class="absolute top-3 left-3 bg-obsidian/85 text-gold-light border border-gold/40 text-[11px] uppercase tracking-wider px-2.5 py-1 rounded-full">${p.tag}</span>
-          </div>
-          <div class="p-5 flex-1 flex flex-col">
-            <h3 class="font-display text-lg text-white font-semibold">${p.name}</h3>
-            <p class="text-sm text-gray-400 mt-1 flex-1">${p.desc}</p>
-            <p class="text-[11px] text-emerald-400 mt-2">&bull; Ready for pickup / local dispatch</p>
-            <div class="mt-3">
-              <select id="pack-${p.id}" class="w-full bg-obsidian border border-gold/30 text-gray-200 text-xs rounded-lg px-3 py-2 focus:outline-none focus:border-gold">
-                ${p.packOptions.map(opt => `<option value="${opt}">${opt}</option>`).join('')}
-              </select>
-            </div>
-            <div class="flex items-center justify-between mt-4 pt-4 border-t border-gold/15">
-              <span class="font-display text-xl gold-text font-bold">₹${p.price}</span>
-              <button onclick="addToCart(${p.id})" class="gold-btn px-4 py-2 rounded-full text-xs uppercase tracking-wider">Add to Cart</button>
-            </div>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    function addToCart(id) {
-      const packEl = document.getElementById(`pack-${id}`);
-      const selectedPack = packEl ? packEl.value : 'Single';
-      const existing = cart.find(i => i.id === id && i.pack === selectedPack);
-      if (existing) {
-        existing.qty += 1;
-      } else {
-        const prod = products.find(p => p.id === id);
-        cart.push({ ...prod, pack: selectedPack, qty: 1 });
-      }
-      updateCartUI();
-      cartDrawer.classList.remove('hidden');
-    }
-
-    function changeQty(index, delta) {
-      cart[index].qty += delta;
-      if (cart[index].qty <= 0) cart.splice(index, 1);
-      updateCartUI();
-    }
-
-    function updateCartUI() {
-      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
-      const totalPrice = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
-      cartCount.textContent = totalItems;
-      cartTotalEl.textContent = `₹${totalPrice}`;
-
-      if (cart.length === 0) {
-        cartItemsEl.innerHTML = `<p class="text-gray-400 text-sm text-center py-10">Your cart is empty.</p>`;
-        return;
-      }
-
-      cartItemsEl.innerHTML = cart.map((i, idx) => `
-        <div class="flex items-center gap-4 bg-obsidian gold-border rounded-xl p-3">
-          <img src="${i.img}" onerror="this.onerror=null; this.src='${i.fallbackImg}';" alt="${i.name}" class="w-16 h-16 rounded-lg object-cover shrink-0" />
-          <div class="flex-1 min-w-0">
-            <h4 class="text-sm font-semibold text-white truncate">${i.name}</h4>
-            <p class="text-[11px] text-gray-400">${i.pack}</p>
-            <p class="text-xs text-gold mt-0.5">₹${i.price} each</p>
-            <div class="flex items-center gap-2 mt-2">
-              <button onclick="changeQty(${idx}, -1)" class="w-6 h-6 rounded bg-charcoal border border-gold/40 text-gold text-xs">-</button>
-              <span class="text-xs font-semibold">${i.qty}</span>
-              <button onclick="changeQty(${idx}, 1)" class="w-6 h-6 rounded bg-charcoal border border-gold/40 text-gold text-xs">+</button>
-            </div>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach(b => {
-          b.className = 'filter-btn px-4 py-1.5 rounded-full text-xs sm:text-sm border border-gold/30 text-gray-300 hover:border-gold';
-        });
-        btn.className = 'filter-btn gold-btn px-4 py-1.5 rounded-full text-xs sm:text-sm';
-        currentFilter = btn.dataset.filter;
-        renderProducts();
-      });
-    });
-
-    document.getElementById('sort-select').addEventListener('change', (e) => {
-      currentSort = e.target.value;
-      renderProducts();
-    });
-
-    document.getElementById('open-cart-btn').addEventListener('click', () => cartDrawer.classList.remove('hidden'));
-    document.getElementById('close-cart-btn').addEventListener('click', () => cartDrawer.classList.add('hidden'));
-    document.getElementById('cart-backdrop').addEventListener('click', () => cartDrawer.classList.add('hidden'));
-
-    document.getElementById('whatsapp-order-btn').addEventListener('click', () => {
-      if (cart.length === 0) return;
-      const lines = cart.map(i => `- ${i.name} [${i.pack}] x${i.qty} (₹${i.price * i.qty})`).join('%0A');
-      const total = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
-      const message = `Hello Empire Aquatics! I would like to inquire about:%0A${lines}%0A%0AEstimated Total: ₹${total}`;
-      window.open(`https://wa.me/917019353127?text=${message}`, '_blank');
-    });
-
-    renderProducts();
-  </script>
-</body>
-</html>
+      { id: 1, name: "Jumbo Size Bumblebee Guppy", category: "guppies-mollies", price: 90, tag: "New Arrival", packOptions: ["Single", "Pair", "Pack of 4"], img: "bumblebee-guppy.jpg", fallbackImg: "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=600&q=80", desc: "Jumbo size bumblebee guppy — active and healthy showroom stock." },
+      { id: 2, name: "White Tuxedo Guppy (Offer Sale)", category: "guppies-mollies", price: 75, tag: "Offer Sale", packOptions: ["Single", "Pair", "Pack of 4"], img: "white-tuxedo-guppy.jpg", fallbackImg: "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=600&q=80", desc: "Special offer sale on crisp White Tuxedo Guppies." },
+      { id: 3, name: "Koi Swordtail", category: "guppies-mollies", price: 100, tag: "New Arrival", packOptions: ["Single", "Pair"], img: "koi-swordtail.jpg", fallbackImg: "
